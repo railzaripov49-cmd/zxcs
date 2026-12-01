@@ -1,0 +1,8 @@
+{
+  "key.sandevistan.activate": "Activate Sandevistan",
+  "key.category.sandevistan": "Sandevistan",
+  "msg.sandevistan.on": "SANDEVISTAN: ONLINE",
+  "msg.sandevistan.left": "Sandevistan: %s s left",
+  "msg.sandevistan.off": "Sandevistan: overheated, cooling down",
+  "msg.sandevistan.cooldown": "Sandevistan cooling down: %s s"
+}

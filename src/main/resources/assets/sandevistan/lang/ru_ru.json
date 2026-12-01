@@ -1,0 +1,8 @@
+{
+  "key.sandevistan.activate": "Включить сандевистан",
+  "key.category.sandevistan": "Сандевистан",
+  "msg.sandevistan.on": "САНДЕВИСТАН: ВКЛЮЧЁН",
+  "msg.sandevistan.left": "Сандевистан: осталось %s с",
+  "msg.sandevistan.off": "Сандевистан: перегрев, остывает",
+  "msg.sandevistan.cooldown": "Сандевистан остывает: %s с"
+}

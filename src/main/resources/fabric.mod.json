@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sandevistan",
+  "version": "${version}",
+  "name": "Sandevistan",
+  "description": "Сандевистан: разгон, замедление всего вокруг, откат после.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.sandevistan.SandevistanMod"],
+    "client": ["com.sandevistan.SandevistanClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
